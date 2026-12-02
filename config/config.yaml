@@ -1,0 +1,11 @@
+window: 60s
+random_state: 42
+exp2:
+  train_fraction: 0.70
+  normal_threshold_quantile: 0.95
+  isolation_forest_estimators: 300
+exp4:
+  rolling_windows: 3
+  pca_variance: 0.95
+  clusters: 8
+  minibatch_size: 2048
